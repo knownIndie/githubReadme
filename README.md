@@ -122,9 +122,9 @@ The current implementation includes Google authentication, database integration,
 
 ## Currently Learning
 
-I am working beyond basic AI API integration into agent orchestration, retrieval and vector databases, structured evaluation, and observability. My current learning targets include LangChain, LangGraph, promptfoo, and Langfuse.
+Exploring agent workflows, retrieval, evaluation, and observability through small projects using LangGraph, promptfoo, and Langfuse.
 
-I am open to frontend, full-stack, developer-tooling, and AI-product internships where I can contribute to real product work while developing deeper AI engineering experience.
+Open to frontend, full-stack, developer-tooling, and AI-product internships.
 
 ## Connect
 
