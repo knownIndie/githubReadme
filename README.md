@@ -21,44 +21,6 @@ It supports:
 [![npm version](https://img.shields.io/npm/v/kontxt-cli)](https://www.npmjs.com/package/kontxt-cli)
 ![license](https://img.shields.io/badge/license-non--commercial-blue)
 
-Current npm release: `0.1.4`
-
-Install it globally:
-
-```bash
-npm install -g kontxt-cli
-```
-
-#### Useful commands
-
-```bash
-# Package the full repository into one context file
-kontxt -e
-
-# Split a large repository into files with a 64k token budget
-kontxt -e --64k
-
-# Package only changed, staged, and untracked files
-kontxt -e --changed --32k
-
-# Package only files prepared for the next commit
-kontxt -e --staged --32k
-
-# Package work on the current branch since it diverged from main
-kontxt -e --since main --64k
-
-# Package the latest Git stash without modifying the worktree
-kontxt -e --stash --32k
-
-# Extract lightweight code structure instead of full JS/TS contents
-kontxt -e --skeleton --32k
-
-# Print the repository tree without creating context files
-kontxt -t
-```
-
-Generated files are written under `.kontxt/`.
-
 ### [LUMA](https://github.com/knownIndie/luma)
 
 A course marketplace MVP built with Next.js, TypeScript, Prisma, PostgreSQL, Clerk, and Stripe. It includes instructor course management, role-aware access, checkout, webhook-driven enrollment, and student learning views.
