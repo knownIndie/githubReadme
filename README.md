@@ -4,7 +4,7 @@ Full-stack developer moving into AI engineering through developer tooling, LLM c
 
 I work primarily with TypeScript, JavaScript, and Python. My recent work focuses on building web products and exploring a practical problem in AI-assisted development: turning large, messy codebases into context that language models can use effectively.
 
-## Building
+## Building - [devscreen](https://github.com/knownIndie/devscreen) , [foodio](https://github.com/knownIndie/devscreen)
 
 ### [kontxt-cli](https://github.com/knownIndie/kontxt-cli)
 
