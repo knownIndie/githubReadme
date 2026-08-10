@@ -1,51 +1,81 @@
-# Aryan Bhardwaj
+<div align="center">
+  <h1>Aryan Bhardwaj</h1>
+  <p><strong>Full-stack TypeScript developer building developer tools and web products.</strong></p>
+  <p>
+    CLI workflows · Browser extensions · Authentication · Payments · Relational data
+  </p>
+  <p>
+    <a href="https://portfolio-bhardwaj.vercel.app"><strong>Portfolio</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/aryan-bhardwaj-56129422b/"><strong>LinkedIn</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/knownIndie"><strong>GitHub</strong></a>
+  </p>
+  <p><em>Open to frontend, full-stack TypeScript, developer-tooling, and AI-product internships or entry-level roles.</em></p>
+</div>
 
-Full-stack developer moving into AI engineering through developer tooling, LLM context management, agent workflows, and evaluation systems.
+---
 
-I work primarily with TypeScript, JavaScript, and Python. My recent work focuses on building web products and exploring a practical problem in AI-assisted development: turning large, messy codebases into context that language models can use effectively.
+## Selected work
 
-## Building 
-- [devscreen](https://github.com/knownIndie/devscreen) , [foodio](https://github.com/knownIndie/devscreen)
-
-## Projects
 ### [kontxt-cli](https://github.com/knownIndie/kontxt-cli)
 
-A CLI that packages codebases into deterministic, AI-ready Markdown context files.
+A TypeScript CLI that packages codebases into deterministic, AI-ready Markdown context.
 
-It supports:
+- Splits output for 32k, 64k, and 128k token budgets.
+- Supports Git-aware workflows for changed, staged, stashed, and branch-diff files.
+- Respects repository ignore rules and includes automated tests for its CLI workflows.
 
-- 32k, 64k, and 128k token-budget splitting
-- Git-aware modes for changed, staged, stashed, and branch-diff files
-- Skeleton extraction for lightweight JavaScript and TypeScript structure
-- `.gitignore` and `.kontxtignore` rules
-- Deterministic file ordering and output
+`TypeScript` `Node.js` `Bun`
 
-[![npm version](https://img.shields.io/npm/v/kontxt-cli)](https://www.npmjs.com/package/kontxt-cli)
-![license](https://img.shields.io/badge/license-non--commercial-blue)
+[Explore the source and documentation](https://github.com/knownIndie/kontxt-cli) · [View the npm package](https://www.npmjs.com/package/kontxt-cli)
 
-### [LUMA](https://github.com/knownIndie/luma)
+### [Luma](https://github.com/knownIndie/luma)
 
-A course marketplace MVP built with Next.js, TypeScript, Prisma, PostgreSQL, Clerk, and Stripe. It includes instructor course management, role-aware access, checkout, webhook-driven enrollment, and student learning views.
+A full-stack course marketplace covering instructor tools, learner access, checkout, and enrollment.
 
-[Live application](https://luma-37ek.vercel.app/)
+- Gives instructors course-management and content-building workflows.
+- Gates course content by ownership or enrollment.
+- Uses Stripe Checkout and webhook-driven enrollment with Clerk, Prisma, and PostgreSQL.
+
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Clerk` `Stripe`
+
+[Review the implementation](https://github.com/knownIndie/luma) · [Try the deployed demo](https://luma-aryan.vercel.app/)
 
 ### [VoidTube](https://github.com/knownIndie/VoidYoutube)
 
-A Manifest V3 Chrome extension for YouTube watch-time analytics and distraction control. It tracks creator-level usage, handles YouTube's client-side navigation, stores analytics locally, and injects focus controls into the existing interface.
+A Manifest V3 Chrome extension for understanding YouTube usage and reducing distractions.
 
-[Watch the demo](https://youtu.be/EFV6m1Znz7c)
+- Handles YouTube's client-side navigation for session tracking.
+- Stores creator-level watch analytics locally with daily and weekly summaries.
+- Adds focus controls, usage limits, and Markdown export inside the YouTube experience.
 
+`JavaScript` `Chrome Extensions API` `Manifest V3`
 
-## Stack
+[Explore the extension](https://github.com/knownIndie/VoidYoutube) · [Watch the demo](https://youtu.be/EFV6m1Znz7c)
 
-`TypeScript` `JavaScript` `Python` `Node.js` `Next.js` `React` `PostgreSQL` `Prisma` `Drizzle ORM`
+## Currently building
 
-## Currently Learning
+### [FOODIO](https://github.com/knownIndie/FOODIO)
 
-Exploring agent workflows, retrieval, evaluation, and observability through small projects using LangGraph, promptfoo, and Langfuse.
+A food-platform project where I am developing custom authentication and multi-role data foundations. My current focus is authentication hardening, login rate limiting, and the restaurant-owner onboarding flow. The restaurant creation workflow is still in progress.
 
-Open to frontend, full-stack, developer-tooling, and AI-product internships.
+`Next.js` `TypeScript` `Drizzle ORM` `Neon Postgres` `Upstash Redis`
 
-## Connect
+### [DevScreen](https://github.com/knownIndie/devscreen)
 
-[GitHub](https://github.com/knownIndie) | [LinkedIn](https://www.linkedin.com/in/aryan-bhardwaj-56129422b/) | [Portfolio](https://portfolio-bhardwaj.vercel.app)
+An interview-readiness product being built with Better Auth, Neon Postgres, and Drizzle. Authentication and application-profile foundations exist today; onboarding and the core interview, evaluation, and reporting flow are still being developed.
+
+`Next.js` `TypeScript` `Better Auth` `Drizzle ORM` `Neon Postgres`
+
+## What I work on
+
+- TypeScript tooling with predictable output, explicit constraints, and testable behavior.
+- Frontend and full-stack flows involving authentication, authorization, relational data, payments, and webhooks.
+- Developer-facing and user-facing interfaces where documentation, debugging, and edge cases matter.
+
+## Current direction
+
+I am interested in building dependable product and tooling layers around AI-enabled systems. My current strength is shipping and testing the TypeScript application layer around them: interfaces, developer workflows, data flows, and integration boundaries.
+
+If you are hiring for frontend, full-stack TypeScript, developer-tooling, or AI-product work, [view my portfolio](https://portfolio-bhardwaj.vercel.app) or [contact me through LinkedIn](https://www.linkedin.com/in/aryan-bhardwaj-56129422b/).
